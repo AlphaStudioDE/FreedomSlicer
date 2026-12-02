@@ -18,7 +18,7 @@ This is what modularity gives you. Each engine can bring its own profiles, setti
 
 **Snapmaker Orca is our most complete integration today.** Choose a printer and one of its bundled profiles, adjust settings for the whole plate or a single object, assign filaments, slice, and inspect the toolpaths layer by layer. On the **Snapmaker U1**, we’ve tested the whole LAN workflow from a model to a physical print.
 
-The Snapmaker account page opens in its own FreedomSlicer window while **Snapmaker Control** runs in the background. The connections list labels printers by **LAN** or **Snapmaker Cloud**. **U1 Command Center** is an optional module for viewing the camera and controlling the printer. The Store also offers **PrusaSlicer 2** with bundled profiles. [Snapmaker Orca module release](https://github.com/AlphaStudioDE/freedomslicer-demo/releases/tag/snapmaker-orca-0.2.30-rc.16)
+The Snapmaker account page opens in its own FreedomSlicer window while **Snapmaker Control** runs in the background. The connections list labels printers by **LAN** or **Snapmaker Cloud**. **U1 Command Center** is an optional module for viewing the camera and controlling the printer. The Store also offers **PrusaSlicer 2** with bundled profiles. [Desktop module release](https://github.com/AlphaStudioDE/FreedomSlicer/releases/tag/native-integrations-desktop-20261202)
 
 ![Layer and toolpath preview of a cube sliced with the Snapmaker Orca engine](media/desktop-0.0.35/snapmaker-orca-preview.png)
 
