@@ -10,7 +10,25 @@ I built FreedomSlicer because I wanted to work with different printers and slici
 
 This is what modularity gives you. Each engine can bring its own profiles, settings, and tools. If your favorite slicer is missing, its developer or someone in the community can build an adapter using the same SDK and module system as the existing integrations. Adding a new engine, printer, or way of working can start with one module.
 
-**[Download FreedomSlicer 0.0.35 for Windows x64](https://github.com/AlphaStudioDE/FreedomSlicer/releases/download/v0.0.35/FreedomSlicer-Windows-x64-0.0.35-Setup.exe)** · [Release notes](https://github.com/AlphaStudioDE/FreedomSlicer/releases/tag/v0.0.35) · [Try FreedomSlicer Lite in your browser](https://alphastudiode.github.io/freedomslicer-demo/)
+## Download FreedomSlicer 0.0.35 · Desktop Preview 5
+
+| Computer | Download |
+| --- | --- |
+| Windows · Intel or AMD 64-bit | [Installer](https://github.com/AlphaStudioDE/FreedomSlicer/releases/download/v0.0.35-platform.5/FreedomSlicer-0.0.35-platform-05.exe) |
+| Linux · Intel or AMD 64-bit | [Debian / Ubuntu](https://github.com/AlphaStudioDE/FreedomSlicer/releases/download/v0.0.35-platform.5/FreedomSlicer-0.0.35-amd64.deb) · [AppImage](https://github.com/AlphaStudioDE/FreedomSlicer/releases/download/v0.0.35-platform.5/FreedomSlicer-0.0.35-x86_64.AppImage) |
+| Linux · ARM64 | [Debian / Ubuntu](https://github.com/AlphaStudioDE/FreedomSlicer/releases/download/v0.0.35-platform.5/FreedomSlicer-0.0.35-arm64.deb) · [AppImage](https://github.com/AlphaStudioDE/FreedomSlicer/releases/download/v0.0.35-platform.5/FreedomSlicer-0.0.35-aarch64.AppImage) |
+| Mac · Apple Silicon | [DMG](https://github.com/AlphaStudioDE/FreedomSlicer/releases/download/v0.0.35-platform.5/FreedomSlicer-0.0.35-mac-arm64.dmg) |
+| Mac · Intel | [DMG](https://github.com/AlphaStudioDE/FreedomSlicer/releases/download/v0.0.35-platform.5/FreedomSlicer-0.0.35-mac-x64.dmg) |
+
+[Release notes](https://github.com/AlphaStudioDE/FreedomSlicer/releases/tag/v0.0.35-platform.5) · [SHA-256 checksums](https://github.com/AlphaStudioDE/FreedomSlicer/releases/download/v0.0.35-platform.5/SHA256SUMS.txt) · [Browser demo](https://alphastudiode.github.io/freedomslicer-demo/)
+
+**Planning to slice today? Choose Windows x64.** Slicing engines are separate Store downloads. At release time the public native catalog lists Windows x64 packages. Linux and Mac users can explore the workspace, but need a compatible engine release before slicing through the Store.
+
+**Linux preview.** Both architectures launched in Ubuntu 24.04 virtual machines using software graphics. Local Snapmaker Orca slicing was tested on x64 with a private test catalog. Linux x64 requires an x86-64-v2 compatible CPU. For AppImage, enable execution in the file properties before opening.
+
+**Mac preview.** Both disk images passed integrity and native library checks on macOS. The graphical workflow still needs testing. The apps are ad hoc signed and have no Apple notarization. macOS may block launch.
+
+[Previous Windows preview](https://github.com/AlphaStudioDE/FreedomSlicer/releases/tag/v0.0.35)
 
 ![FreedomSlicer 0.0.35 with its origami bird model and vertical tool palette](media/desktop-0.0.35/workspace.png)
 
@@ -30,7 +48,7 @@ Open **Store** and download the modules you need for free. It’s a place for th
 
 ## Laser Studio takes the workspace beyond 3D printing
 
-**Laser Studio** shows how far you can take the idea. It adds a dedicated laser engraving workspace where you can edit artwork and text, lay out a batch of parts, and preview or simulate the toolpaths. The **0.103.1** module has its own GitHub release. Availability in FreedomSlicer depends on publication in the Store. [Laser Studio module release](https://github.com/AlphaStudioDE/LaserStudio/releases/tag/laser-module-v0.103.1)
+**Laser Studio** shows how far you can take the idea. It adds a dedicated laser engraving workspace where you can edit artwork and text, lay out a batch of parts, and preview or simulate the toolpaths. The **0.105.0** module has its own GitHub release. Availability in FreedomSlicer depends on publication in the Store. [Laser Studio module release](https://github.com/AlphaStudioDE/LaserStudio/releases/tag/laser-module-v0.105.0)
 
 ![Laser Studio previewing the engraving toolpaths for a batch of six parts](media/desktop-0.0.35/laser-studio.png)
 
@@ -38,7 +56,7 @@ If there’s a tool you wish your slicer had, you can build it as a module. **Wh
 
 ## Getting started
 
-1. Install FreedomSlicer on **Windows x64** and open **Store**.
+1. For the current printing workflow, install the Windows x64 preview and open **Store**.
 2. Install **Snapmaker Orca** or **PrusaSlicer 2**, then restart FreedomSlicer.
 3. Choose your engine, printer, and print profile. Import a model, click **Slice**, and inspect the toolpaths in **Preview**.
 
